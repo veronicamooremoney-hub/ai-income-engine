@@ -1,0 +1,21 @@
+[
+  {
+    "id": "jasper-vs-copy-ai",
+    "title": "Jasper vs Copy.ai",
+    "toolA": {
+      "name": "Jasper",
+      "price": "$39/mo",
+      "pros": ["Advanced long-form editor", "Brand voice features"],
+      "cons": ["Steeper learning curve", "More expensive"],
+      "link": "https://jasper.ai"
+    },
+    "toolB": {
+      "name": "Copy.ai",
+      "price": "$36/mo",
+      "pros": ["Easy to use", "Great for social media"],
+      "cons": ["Less control for long-form"],
+      "link": "https://copy.ai"
+    },
+    "summary": "While both tools are excellent for AI writing, Jasper is better for professional marketers and long-form content, whereas Copy.ai is better for quick social media posts and beginners."
+  }
+]
